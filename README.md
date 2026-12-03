@@ -38,3 +38,8 @@ php artisan remontee:capacite ABS3 --heures=10
 - Liste, détail et ajout de projets
 - Capacité journalière de chaque remontée (`Remontee::capaciteJournaliere`)
 - Suppression d'un projet impossible s'il contient des remontées
+
+## Connexion
+
+Toutes les pages sont protégées par authentification.
+Compte de test : `admin@montval.fr` / `password`

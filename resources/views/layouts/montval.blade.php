@@ -12,6 +12,12 @@
 </head>
 <body>
 <h1><a href="{{ route('projets.index') }}">Montval</a></h1>
+@auth
+    <form method="POST" action="{{ route('logout') }}">
+        @csrf
+        <button type="submit">Se déconnecter</button>
+    </form>
+@endauth
 @if (session('succes')) <p class="ok">{{ session('succes') }}</p> @endif
 @if ($errors->any())
     <ul class="erreur">@foreach ($errors->all() as $e) <li>{{ $e }}</li> @endforeach</ul>
